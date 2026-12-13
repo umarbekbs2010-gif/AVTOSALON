@@ -4,7 +4,6 @@ from .models import Avtosalon, Transport
 from .serializers import AvtosalonSerializer, TransportSerializer
 
 
-# ---------- Avtosalon ----------
 class AvtosalonListAPIView(ListAPIView):
     queryset = Avtosalon.objects.all()
     serializer_class = AvtosalonSerializer
@@ -25,7 +24,12 @@ class AvtosalonDeleteAPIView(DestroyAPIView):
     serializer_class = AvtosalonSerializer
 
 
-# ---------- Transport ----------
+
+
+
+
+
+
 class TransportListAPIView(ListAPIView):
     queryset = Transport.objects.all()
     serializer_class = TransportSerializer
